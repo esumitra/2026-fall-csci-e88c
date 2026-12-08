@@ -1,0 +1,2 @@
+machine_id,window_start_sec,sample_count,avg_cpu,avg_memory,p95_cpu,p95_memory,first_sample_sec,last_sample_sec,avg_mem_gps,mem_gps_count,avg_mkpi,mkpi_count,avg_net_in,net_in_count,avg_net_out,net_out_count,avg_disk_io_percent,disk_io_percent_count,pressure,low_utilization,sparse_window,cpu_change_pp,abrupt_cpu_change,sustained_pressure
+m_4,0,1,20.0,20.0,20.0,20.0,0.5,0.5,,0,,0,,0,2.0,1,3.0,1,false,false,true,,false,false

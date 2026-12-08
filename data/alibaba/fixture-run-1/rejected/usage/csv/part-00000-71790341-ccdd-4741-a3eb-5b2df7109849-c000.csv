@@ -1,0 +1,2 @@
+raw_line,machine_id,time_stamp,cpu_util_percent,mem_util_percent,mem_gps,mkpi,net_in,net_out,disk_io_percent,reject_reason
+"bad,0,101,10,,,1,2,3",bad,0.0,101.0,10.0,,,1.0,2.0,3.0,invalid_cpu_or_memory

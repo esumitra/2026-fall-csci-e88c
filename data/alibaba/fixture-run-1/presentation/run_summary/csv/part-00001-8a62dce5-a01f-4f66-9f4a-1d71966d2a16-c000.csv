@@ -1,0 +1,11 @@
+metric,value
+duplicate_usage_rows,1
+metadata_rows,3
+rejected_metadata_rows,0
+duplicate_metadata_rows,0
+metadata_unmatched_rows,4
+optional_invalid_values,3
+observed_windows,6
+sparse_windows,1
+changed_baseline_windows,not_compared
+validation,passed

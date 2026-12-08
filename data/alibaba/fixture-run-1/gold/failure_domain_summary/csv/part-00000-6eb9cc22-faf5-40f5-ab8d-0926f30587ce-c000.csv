@@ -1,0 +1,4 @@
+metadata_matched,failure_domain_1,failure_domain_2,sample_count,machines,avg_cpu,avg_memory
+true,2,zone_b,6,1,50.0,25.0
+true,1,zone_a,6,1,87.5,20.0
+false,,,4,2,8.75,12.5

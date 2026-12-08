@@ -1,0 +1,2 @@
+machine_id,observed_windows,sample_count,pressure_windows,sustained_windows,low_windows,peak_window_cpu,peak_window_memory,pressure_rate
+m_4,1,1,0,0,0,20.0,20.0,0.0
