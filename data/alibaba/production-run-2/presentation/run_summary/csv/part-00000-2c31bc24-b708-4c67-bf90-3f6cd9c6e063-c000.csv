@@ -1,0 +1,11 @@
+metric,value
+usage_path,/opt/spark-data/alibaba/raw/machine_usage.csv
+metadata_path,/opt/spark-data/alibaba/raw/machine_meta.csv
+start_sec_inclusive,0.0
+end_sec_exclusive,7200.0
+min_rows,1000000
+rules,"RuleConfig(80.0,90.0,10.0,20.0,30.0,3)"
+window_seconds,300
+selected_usage_rows,1524872
+accepted_usage_rows,1524872
+rejected_usage_rows,0

@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+      <title>Cluster resource analytics</title>
+      <style>body{font:16px sans-serif;max-width:1000px;margin:40px auto;padding:0 20px}
+      td{border:1px solid #ddd;padding:6px}table{border-collapse:collapse}svg{width:100%}</style>
+      <h1>Cluster resource analytics</h1><p>Observed resource patterns, not confirmed failures.
+      Sparse windows are identified in the exported metrics.</p><table><tr><td>usage_path</td><td>/opt/spark-data/alibaba/fixtures/machine_usage.csv</td></tr><tr><td>metadata_path</td><td>/opt/spark-data/alibaba/fixtures/machine_meta.csv</td></tr><tr><td>start_sec_inclusive</td><td>0.0</td></tr><tr><td>end_sec_exclusive</td><td>1800.0</td></tr><tr><td>min_rows</td><td>0</td></tr><tr><td>rules</td><td>RuleConfig(80.0,90.0,10.0,20.0,30.0,3)</td></tr><tr><td>window_seconds</td><td>300</td></tr><tr><td>selected_usage_rows</td><td>20</td></tr><tr><td>accepted_usage_rows</td><td>16</td></tr><tr><td>rejected_usage_rows</td><td>3</td></tr><tr><td>duplicate_usage_rows</td><td>1</td></tr><tr><td>metadata_rows</td><td>3</td></tr><tr><td>rejected_metadata_rows</td><td>0</td></tr><tr><td>duplicate_metadata_rows</td><td>0</td></tr><tr><td>metadata_unmatched_rows</td><td>4</td></tr><tr><td>optional_invalid_values</td><td>3</td></tr><tr><td>observed_windows</td><td>6</td></tr><tr><td>sparse_windows</td><td>1</td></tr><tr><td>changed_baseline_windows</td><td>not_compared</td></tr><tr><td>validation</td><td>passed</td></tr></table><h2>m_1</h2><p>Pressure rate: 0.75;
+        first 4 observed windows shown. Blue CPU; orange memory; red dots mark pressure windows.</p>
+        <svg viewBox="0 0 800 270" role="img" aria-label="CPU and memory percentages">
+        <path d="M45 20V220H745" stroke="black" fill="none"/>
+        <text x="5" y="25">100%</text><text x="15" y="225">0%</text>
+        <text x="45" y="255">Elapsed seconds 0</text>
+        <text x="600" y="255">1200</text>
+        <polyline points="45.00,40.00 220.00,50.00 395.00,40.00" fill="none" stroke="#1565c0" stroke-width="2"/><polyline points="745.00,200.00" fill="none" stroke="#1565c0" stroke-width="2"/><polyline points="45.00,180.00 220.00,180.00 395.00,160.00" fill="none" stroke="#d55e00" stroke-width="2"/><polyline points="745.00,180.00" fill="none" stroke="#d55e00" stroke-width="2"/><circle cx="45.00" cy="230" r="3" fill="#b71c1c"/><circle cx="220.00" cy="230" r="3" fill="#b71c1c"/><circle cx="395.00" cy="230" r="3" fill="#b71c1c"/></svg><h2>m_2</h2><p>Pressure rate: 0.0;
+        first 1 observed windows shown. Blue CPU; orange memory; red dots mark pressure windows.</p>
+        <svg viewBox="0 0 800 270" role="img" aria-label="CPU and memory percentages">
+        <path d="M45 20V220H745" stroke="black" fill="none"/>
+        <text x="5" y="25">100%</text><text x="15" y="225">0%</text>
+        <text x="45" y="255">Elapsed seconds 0</text>
+        <text x="600" y="255">300</text>
+        <polyline points="45.00,210.00" fill="none" stroke="#1565c0" stroke-width="2"/><polyline points="45.00,200.00" fill="none" stroke="#d55e00" stroke-width="2"/></svg><h2>m_4</h2><p>Pressure rate: 0.0;
+        first 1 observed windows shown. Blue CPU; orange memory; red dots mark pressure windows.</p>
+        <svg viewBox="0 0 800 270" role="img" aria-label="CPU and memory percentages">
+        <path d="M45 20V220H745" stroke="black" fill="none"/>
+        <text x="5" y="25">100%</text><text x="15" y="225">0%</text>
+        <text x="45" y="255">Elapsed seconds 0</text>
+        <text x="600" y="255">300</text>
+        <polyline points="45.00,180.00" fill="none" stroke="#1565c0" stroke-width="2"/><polyline points="45.00,180.00" fill="none" stroke="#d55e00" stroke-width="2"/></svg></html>

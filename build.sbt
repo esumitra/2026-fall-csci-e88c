@@ -107,6 +107,18 @@ lazy val root = (project in file("."))
     name := "multi-module-project",
     description := "A multi-module project for Scala and Big data frameworks like Spark, Beam, and Kafka",
   )
+// k8s project settings
+  lazy val k8sProject = project
+  .in(file("k8s-project"))
+  .settings(
+    Test / parallelExecution := false,
+    scalaVersion := "2.13.16",
+    libraryDependencies ++= Seq(
+      "org.apache.spark" %% "spark-sql" % "4.0.1" % "provided",
+      "org.scalatest" %% "scalatest" % "3.2.19" % Test
+    )
+  )
+
 
 // Custom task to zip files for homework submission
 lazy val zipHomework = taskKey[Unit]("zip files for homework submission")
